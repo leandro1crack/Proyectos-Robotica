@@ -91,7 +91,7 @@ window.GALLERY_CONFIG = {
       placeholder: "#ecc900",
       title: "SmartBin",
       desc: "Instalación de un servomotor y 1 sensor ultrasonico a un tacho de basura.",
-      canvaLink: "https://canva.link/r72u559kic747sv",
+      canvaLink: "https://canva.link/t3uci86ppu44zpk",
       wall: "left",
       position: 5,
     },
