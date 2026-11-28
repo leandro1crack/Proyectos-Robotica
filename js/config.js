@@ -111,7 +111,7 @@ window.GALLERY_CONFIG = {
       id: "obra6",
       texture: "assets/obra6.jpg",
       placeholder: "#c2bfba",
-      title: "Display de 7 segmentos (0-9)"
+      title: "Display de 7 segmentos (0-9)",
       desc: "Uso de un display de 7 segmentos del 0-9 con y sin boton",
       canvaLink: "https://canva.link/gs8oe3sb24sxr3f",
       wall: "right",
